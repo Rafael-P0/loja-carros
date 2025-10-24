@@ -1,0 +1,19 @@
+main {
+    display: flex;
+    flex-direction: column;
+    height: 400px;
+    .infos {
+        padding: 18px;
+        margin: 50px 100px;
+        h1 {
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 18px;
+        }
+    }
+
+    .mencao {
+        text-align: center;
+    }
+}
